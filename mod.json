@@ -1,0 +1,19 @@
+{
+    "geode": "6.1.0",
+    "gd": { "ios": "2.2091" },
+    "id": "yourname.close-call",
+    "name": "Close Call",
+    "version": "v1.0.0",
+    "developer": "yourname",
+    "description": "Tells you how many frames off your last input was when you die.",
+    "settings": {
+        "max-frames": {
+            "type": "int", "name": "Show if off by less than",
+            "default": 3, "min": 1, "max": 10
+        },
+        "fps": {
+            "type": "int", "name": "Frame rate to count in",
+            "default": 60, "min": 30, "max": 240
+        }
+    }
+}
